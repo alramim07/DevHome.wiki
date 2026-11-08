@@ -1,5 +1,3 @@
-## 📖 Documentation {#documentation}
-
 ### 🔧 Quick Start
 1. **Clone & Setup**
    ```bash
@@ -123,14 +121,10 @@ BROWSERSHOT_CHROME_PATH=/usr/bin/google-chrome
 ## 📞 Support
 
 - 📧 **Email**: [sakibramim4@gmail.com](mailto:sakibramim4@gmail.com)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/lynsromero/DevHome/issues)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/alramim07/DevHome/issues)
 
 ---
 
 <div align="center">
-
 **⭐ Star this repository if it helped you!**
-
-[🔝 Back to top](#devhome---developer-portfolio-platform)
-
 </div>
